@@ -15,7 +15,7 @@ int main() {
         long long total = 0, maxi = a[0];
         for (int i = 0; i < n; ++i) {
             total += max(a[i], a[(i + 1) % n]); 
-            if (a[i] > maxi) maxi = a[i];           
+            if (a[i] > maxi) maxi = a[i];              
         }
         cout <<total - maxi<<endl;
     }

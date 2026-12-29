@@ -1,0 +1,1 @@
+{"name":"Local: Xsquare And Double Strings","url":"d:\\Coding\\C++_Work\\CP\\Xsquare And Double Strings.cpp","tests":[{"id":1768554062596,"input":"5\nwow\ntata\na\nab\nlala","output":"Yes\nYes\nNo\nNo\nYes"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Coding\\C++_Work\\CP\\Xsquare And Double Strings.cpp","group":"local","local":true}

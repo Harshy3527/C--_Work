@@ -230,7 +230,7 @@ int main()
         }
         cout << endl;
         cout << "Press 0 to exit and and any other number to run again :- " << endl;
-        cin >> input;
+        cin >> input; 
     }
 }
 // Harshit Verma ; 21st September 11.32 am

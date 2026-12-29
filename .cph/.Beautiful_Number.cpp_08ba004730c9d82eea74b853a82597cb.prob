@@ -1,0 +1,1 @@
+{"name":"Local: Beautiful_Number","url":"d:\\Coding\\C++_Work\\Beautiful_Number.cpp","tests":[{"id":1772032952164,"input":"4\n1\n37\n645\n2374236843276813\n","output":"0\n1\n2\n12\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Coding\\C++_Work\\Beautiful_Number.cpp","group":"local","local":true}

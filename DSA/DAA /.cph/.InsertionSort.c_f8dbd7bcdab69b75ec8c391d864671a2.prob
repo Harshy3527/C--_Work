@@ -1,0 +1,1 @@
+{"name":"Local: InsertionSort","url":"/mnt/01DCEB65E9524720/Coding/C++_Work/DSA/DAA /InsertionSort.c","tests":[{"id":1787044763044,"input":"5 \n2 8 3 1 4 ","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/mnt/01DCEB65E9524720/Coding/C++_Work/DSA/DAA /InsertionSort.c","group":"local","local":true}

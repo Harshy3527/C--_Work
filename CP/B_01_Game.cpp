@@ -1,0 +1,51 @@
+/****************************************************************************************
+
+██╗  ██╗ █████╗ ██████╗ ███████╗██╗  ██╗██╗   ██╗██╗   ██╗
+██║  ██║██╔══██╗██╔══██╗██╔════╝██║  ██║╚██╗ ██╔╝██║   ██║
+███████║███████║██████╔╝███████╗███████║ ╚████╔╝ ██║   ██║
+██╔══██║██╔══██║██╔══██╗╚════██║██╔══██║  ╚██╔╝  ╚██╗ ██╔╝
+██║  ██║██║  ██║██║  ██║███████║██║  ██║   ██║    ╚████╔╝ 
+╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝   ╚═╝     ╚═══╝  
+
+****************************************************************************************/
+
+#include <bits/stdc++.h>
+using namespace std;
+#define fastio ios::sync_with_stdio(false); cin.tie(nullptr)
+#define ll long long
+#define ull unsigned long long
+#define ld long double
+const ll INF = 1e18;
+const int MOD = 1e9 + 7;
+using vi  = vector<int>;
+using vll = vector<ll>;
+#define FOR(i,a,b) for (int i = (a); i < (b); i++)
+#define repp(i,a,b) for (int i = (a); i >= (b); i--)
+#define FORR(x,v) for (auto &x : v)
+#define all(x) (x).begin(), (x).end()
+#define rall(x) (x).rbegin(), (x).rend()
+#define sz(x) (int)(x).size()
+#define pb push_back
+#define eb emplace_back
+#define ff first
+#define ss second
+
+void solve() {
+    string s; cin>>s;
+    int cnt0 =0, cnt1 =0; 
+    FORR(x, s){
+        if(x=='0')cnt0++; 
+        if(x=='1')cnt1++; 
+    }
+    if(min(cnt0,cnt1)%2)cout<<"DA"<<endl;
+    else cout<<"NET"<<endl;
+}
+
+int main() {
+    fastio;
+    int T = 1; cin >> T;
+    while (T--) {
+        solve();
+    }
+    return 0;
+}
